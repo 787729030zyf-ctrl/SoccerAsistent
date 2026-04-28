@@ -65,7 +65,7 @@ const handleSend = async (query) => {
   await scrollToBottom();
 
   try {
-    const response = await fetch('https://soccerasistent-rvqipzd6.edgeone.cool?eo_token=056dcc0240a324619c46df91796ab935&eo_time=1777381696/api/chat', {
+    const response = await fetch('https://fastapl-7basqhezza.edgeone.cool?eo_token=43a53af72dfa2d03ff9755f3881be50c&eo_time=1777382483/api/chat', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ query, session_id: sessionId }),
